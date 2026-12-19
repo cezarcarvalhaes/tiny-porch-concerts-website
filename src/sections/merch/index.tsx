@@ -11,6 +11,7 @@ function Merch() {
 		<Flex
 			id='merch'
 			py={16}
+			px={{ base: 4, md: 8 }}
 			backgroundColor='brand.blue'
 			justifyContent='center'
 		>
