@@ -7,8 +7,7 @@ import {
 import { EventInfo } from '@util/importDateFiles';
 import MonthTabs from './components/MonthTabs';
 
-function Calendar({ dates }: { dates: EventInfo[] }) {
-	const currentYear = new Date().getFullYear();
+function Calendar({ dates, year }: { dates: EventInfo[], year: number }) {
 	return (
 		<Box
 			backgroundColor='brand.lightblue'
@@ -28,7 +27,7 @@ function Calendar({ dates }: { dates: EventInfo[] }) {
 						size='3xl'
 						textAlign='center'
 					>
-						{currentYear} Calendar
+						{year} Calendar
 					</Heading>
 					<MonthTabs dates={dates}/>
 				</Box>

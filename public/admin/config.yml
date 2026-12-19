@@ -178,14 +178,21 @@ collections:
     extension: "yml"
     identifier_field: "month"
     create: true
+    # The season year comes from the Date field: newest year shows on the homepage, older years on /archive.
+    slug: "{{month}}-{{fields.date | date('YYYY')}}"
+    summary: "{{month}} {{fields.date | date('YYYY')}}"
+    sortable_fields: ["date"]
+    view_groups:
+      - { label: "Year", field: "date", pattern: "\\d{4}" }
     fields:
       - label: "Month"
         name: "month"
         widget: "string"
-        required: false
+        hint: "Just the month name, e.g. June. The year comes from Date."
       - label: "Date"
         name: "date"
         widget: "datetime"
+        hint: "The year here decides which season this concert belongs to. Past seasons move to the Archive page automatically once next year's dates are added."
       - label: "Image/Map"
         name: "image"
         widget: "image"

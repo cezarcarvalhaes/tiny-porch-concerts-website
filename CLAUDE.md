@@ -25,7 +25,7 @@ All site content lives in `content/` and is loaded at **build time** via webpack
 - `.md` files → `frontmatter-markdown-loader` (page sections)
 - `.json` files → native import (merch items, sponsors, press links)
 
-**Event dates** (`content/dates/*.yml`) are the most frequently updated content. Each file represents one concert month. `src/util/importDateFiles.ts` uses `require.context` to dynamically import all YML files in that folder and adds a `slug` field (filename without extension). Past years are archived to `content/_archive/{year}/` — files there are ignored by the importer and CMS.
+**Event dates** (`content/dates/<month>-<year>.yml`) are the most frequently updated content. Each file represents one concert month, for every season. `src/util/importDateFiles.ts` uses `require.context` to dynamically import all YML files in that folder and adds a `slug` field (filename without extension). `groupBySeason` groups them by the year of `date`: the newest year is the homepage calendar, older years render on `/archive`.
 
 The `EventInfo` interface in `importDateFiles.ts` is the canonical shape for event data.
 
@@ -54,9 +54,9 @@ Defined in `tsconfig.json`:
 
 ### Adding a new concert month
 
-1. Add a new `.yml` file to `content/dates/` following the shape in `src/util/importDateFiles.ts` (month, date, image, alt, food_vendors, porches).
+1. In the CMS ("Tiny Porch Dates" → New), or as `content/dates/<month>-<year>.yml` following the shape in `src/util/importDateFiles.ts` (month, date, image, alt, food_vendors, porches). `month` is just the month name; the year comes from `date`.
 2. The file is automatically picked up by `importDateFiles` at build time — no code changes needed.
 
 ### Archiving a past year
 
-Move the relevant `.yml` files from `content/dates/` into `content/_archive/{year}/`. The CMS and importer both ignore the archive folder.
+Nothing to do. As soon as any entry has a `date` in a newer year, the homepage switches to that year and the older season appears on `/archive`.

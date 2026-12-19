@@ -46,4 +46,21 @@ const importDateFiles = async (): Promise<EventInfo[]> => {
 	);
 };
 
+export interface Season {
+	year: number;
+	dates: EventInfo[];
+}
+
+// Groups events by the year of their `date`, newest season first.
+export const groupBySeason = (dates: EventInfo[]): Season[] => {
+	const byYear = new Map<number, EventInfo[]>();
+	dates.forEach((event) => {
+		const year = new Date(event.date).getUTCFullYear();
+		byYear.set(year, [...(byYear.get(year) ?? []), event]);
+	});
+	return [...byYear.entries()]
+		.sort(([a], [b]) => b - a)
+		.map(([year, events]) => ({ year, dates: events }));
+};
+
 export default importDateFiles;

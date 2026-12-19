@@ -16,16 +16,18 @@ const dateOptions: Intl.DateTimeFormatOptions = {
 
 const formatDate = (date: string) => new Date(date).toLocaleDateString('en-US', dateOptions);
 
-function MonthTabs({ dates }: { dates: EventInfo[] }) {
+function MonthTabs({ dates, archived = false }: { dates: EventInfo[], archived?: boolean }) {
 	const info = dates.sort((a, b) => new Date(a.date).valueOf() - new Date(b.date).valueOf());
 
-	// Find the next upcoming event based on today's date.
-	const defaultIndex =
-		info.findIndex(({ date }) => {
-			const endOfDate = new Date(date);
-			endOfDate.setHours(23, 59, 59, 999);
-			return endOfDate.valueOf() > Date.now();
-		}) || 0;
+	// Open the next upcoming event; once a season is over, open its first month in the
+	// archive and its last month on the homepage.
+	const nextIndex = info.findIndex(({ date }) => {
+		const endOfDate = new Date(date);
+		endOfDate.setHours(23, 59, 59, 999);
+		return endOfDate.valueOf() > Date.now();
+	});
+	const fallbackIndex = archived ? 0 : Math.max(info.length - 1, 0);
+	const defaultIndex = nextIndex === -1 ? fallbackIndex : nextIndex;
 	return (
 		<Tabs mt={8} display="flex" flexDirection="column" defaultIndex={defaultIndex}>
 			<TabList flexDirection={{ base: 'row' }} border="none" flexWrap="wrap" justifyContent="space-evenly">
@@ -48,7 +50,7 @@ function MonthTabs({ dates }: { dates: EventInfo[] }) {
 							my={8}
 							textAlign="center"
 							borderRadius={12}
-							backgroundColor="brand.blue"
+							backgroundColor={archived ? 'neutral.300' : 'brand.blue'}
 							py={8}
 						>
 							{formatDate(date)}

@@ -11,12 +11,12 @@ import GetInvolved from '@sections/get-involved';
 import TestimonialSection from '@sections/testimonials';
 import Merch from '@sections/merch';
 import Sponsors from '@sections/sponsors';
-import importDateFiles, { EventInfo } from '@util/importDateFiles';
+import importDateFiles, { EventInfo, groupBySeason } from '@util/importDateFiles';
 import RootLayout from '../layouts/RootLayout';
 
 type WindowWithNetlifyIdentity = Window & { netlifyIdentity?: any };
 
-function Home({ dates }: { dates: EventInfo[] }) {
+function Home({ dates, year }: { dates: EventInfo[], year: number }) {
 	if (typeof window !== 'undefined') {
 		const { netlifyIdentity } = window as WindowWithNetlifyIdentity;
 		// Redirect to admin page if user is logged in
@@ -42,7 +42,7 @@ function Home({ dates }: { dates: EventInfo[] }) {
 			</Head>
 			<main className="">
 				<Hero />
-				<Calendar dates={dates}/>
+				<Calendar dates={dates} year={year}/>
 				<Sponsors />
 				<About />
 				<TestimonialSection />
@@ -67,12 +67,12 @@ export default Home;
 // It won't be called on client-side, so you can even do
 // direct database queries.
 export async function getStaticProps() {
-	const dates = await importDateFiles();
-	// By returning { props: { dates } }, the Page component
-	// will receive `dates` as a prop at build time
+	// The newest year with any dates is the current season; older years live on /archive.
+	const [current] = groupBySeason(await importDateFiles());
 	return {
 		props: {
-			dates,
+			dates: current?.dates ?? [],
+			year: current?.year ?? new Date().getFullYear(),
 		},
 	};
 }

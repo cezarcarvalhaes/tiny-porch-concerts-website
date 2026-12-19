@@ -13,6 +13,7 @@ import FooterLink from './FooterLink';
 
 const links = [
 	{ href: '/#about', text: 'About' },
+	{ href: '/archive', text: 'Archive' },
 	{ href: '/faq', text: 'FAQ' },
 	// { href: '', text: 'Our Artists (Coming Soon)' },
 	{ href: '/#get-involved', text: 'Get Involved' },
