@@ -1,0 +1,28 @@
+month: "September  "
+date: 2023-09-24T11:30:00.000-04:00
+image: /images/uploads/tiny-porch-guitar-on-house.png
+alt: Map
+porches:
+  - address: 3102 Ferncliff
+    performers:
+      - name: Elle Christine
+        time: "5:00 "
+      - name: Roger Reynolds
+        time: "6:00 "
+      - name: The Approach
+        time: 7:00
+  - address: "2900 New Kent "
+    performers:
+      - name: "Gene & Gayla and the Fireflies "
+        time: 4:30
+      - name: ExPatriots
+        link: ""
+        time: 5:30
+  - address: 600 W 26th
+    performers:
+      - name: "Odd Junction "
+        link: ""
+        time: 5:15
+      - name: Greasy Bastards
+        link: ""
+        time: 6:15
