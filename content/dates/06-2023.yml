@@ -6,12 +6,18 @@ porches:
   - address: 2708 Hillcrest Rd
     performers:
       - name: Hogweed
+        time: "5:00 "
       - name: "Gene and Gayla Mills and the Fireflies "
+        time: "6:00 "
   - address: "618 W 32nd "
     performers:
       - name: Steve Fisher of the Tin Can Fish Band
+        time: "5:00 "
       - name: Alacranes de R.V.A.
+        time: "6:00 "
   - address: "2900 New Kent "
     performers:
       - name: Kelly Kennedy
+        time: "5:00 "
       - name: "Bronco Lights "
+        time: "6:00 "
