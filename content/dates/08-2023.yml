@@ -1,0 +1,20 @@
+month: "August "
+date: 2023-08-20T11:30:00.000-04:00
+image: /images/uploads/tiny-porch-guitar-on-house.png
+alt: Map
+porches:
+  - address: 3200 Porter
+    performers:
+      - name: Blue Orpheus Orchestra
+      - name: "Bobby Joe Small "
+  - address: "2519 Semmes "
+    performers:
+      - name: Turf Fire
+      - name: "Jude Emerson "
+        link: ""
+  - address: "304 W 29th "
+    performers:
+      - name: Tiny Lights
+        link: https://tinylightsrva.bandcamp.com/album/tiny-lights
+      - name: Virginia Pine
+        link: ""
