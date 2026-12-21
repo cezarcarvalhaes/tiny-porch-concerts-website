@@ -6,13 +6,19 @@ porches:
   - address: "2900 New Kent "
     performers:
       - name: Shera Shi
+        time: "5:00 "
       - name: "Green Brothers "
+        time: "6:00 "
   - address: "3102 Ferncliff "
     performers:
       - name: Dawn Manning
+        time: "5:30 "
       - name: "The Approach "
         link: https://youtube.com/@seancastleberrymusic7769
+        time: 6:30
   - address: 518 W 32nd
     performers:
       - name: Kegtet
+        time: 5:15
       - name: "Freddy and Tina "
+        time: 6:15
