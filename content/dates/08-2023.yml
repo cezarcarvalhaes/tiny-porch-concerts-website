@@ -6,15 +6,21 @@ porches:
   - address: 3200 Porter
     performers:
       - name: Blue Orpheus Orchestra
+        time: "6:00 "
       - name: "Bobby Joe Small "
+        time: "7:00 "
   - address: "2519 Semmes "
     performers:
       - name: Turf Fire
+        time: "5:30 "
       - name: "Jude Emerson "
         link: ""
+        time: "6:30 "
   - address: "304 W 29th "
     performers:
       - name: Tiny Lights
         link: https://tinylightsrva.bandcamp.com/album/tiny-lights
+        time: "5:00 "
       - name: Virginia Pine
         link: ""
+        time: "6:00 "
