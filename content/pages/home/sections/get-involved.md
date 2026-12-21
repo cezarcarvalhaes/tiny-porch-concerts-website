@@ -7,7 +7,9 @@ title: Get Involved
 
 - - -
 
-### **Apply to bring the magic to Porch Night 2027!** *Applications close March 15, 2027.* 
+### **Apply to bring the magic to Porch Night 2027!** 
+
+###### *Applications close March 15, 2027.* 
 
 * [Be a Host Porch 2027](https://docs.google.com/forms/d/e/1FAIpQLSeUUevZwTowhg9HPvkBRqIJbbpnd1R0caCbXonJthyV-yo9rw/viewform)
 * [Perform Live 2027](https://forms.gle/H1ZnfgQx1mV2griA7)
