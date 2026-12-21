@@ -1,0 +1,26 @@
+month: October
+date: 2023-10-29T11:30:00.000-04:00
+image: /images/uploads/tiny-porch-guitar-on-house.png
+alt: Map
+porches:
+  - address: 3102 Ferncliff
+    performers:
+      - name: Bronco Lights
+        time: 4:30
+      - name: Gravy Boat
+        time: 5:30
+  - address: 611 W 32nd
+    performers:
+      - name: Velvet Schmelvet
+        time: 4:00
+      - name: Soundwave Supply Co
+        link: ""
+        time: "5:00 "
+  - address: 615 W 33rd
+    performers:
+      - name: Kailey Conner
+        link: ""
+        time: 5:00
+      - name: Heavy Shtetl
+        link: ""
+        time: "6:00 "
