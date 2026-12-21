@@ -1,0 +1,18 @@
+month: July
+date: 2023-07-16T11:30:00.000-04:00
+image: /images/uploads/tiny-porch-guitar-on-house.png
+alt: Map
+porches:
+  - address: "2900 New Kent "
+    performers:
+      - name: Shera Shi
+      - name: "Green Brothers "
+  - address: "3102 Ferncliff "
+    performers:
+      - name: Dawn Manning
+      - name: "The Approach "
+        link: https://youtube.com/@seancastleberrymusic7769
+  - address: 518 W 32nd
+    performers:
+      - name: Kegtet
+      - name: "Freddy and Tina "
