@@ -5,6 +5,9 @@ alt: Map
 food_vendors:
   - {}
   - {}
+  - link: https://rvalibrary.org/about/locations/westover-hills/
+    name: "Richmond Public Library "
+    logo: /images/uploads/library.png
 porches:
   - performers:
       - {}
