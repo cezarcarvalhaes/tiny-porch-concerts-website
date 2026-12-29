@@ -10,11 +10,11 @@ food_vendors:
     link: https://rvalibrary.org/about/locations/westover-hills/
 porches:
   - performers:
-      - {}
-      - {}
+      - time: "5:00 "
+      - time: "6:00 "
   - performers:
-      - {}
-      - {}
+      - time: 5:30
+      - time: "6:30 "
   - performers:
-      - {}
-      - {}
+      - time: "6:00 "
+      - time: "7:00 "
