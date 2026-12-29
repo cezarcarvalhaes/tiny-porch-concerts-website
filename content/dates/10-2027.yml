@@ -10,11 +10,11 @@ food_vendors:
     logo: /images/uploads/library.png
 porches:
   - performers:
-      - {}
-      - {}
+      - time: 4:00
+      - time: "5:00 "
   - performers:
-      - {}
-      - {}
+      - time: "4:30 "
+      - time: "5:30 "
   - performers:
-      - {}
-      - {}
+      - time: "5:00 "
+      - time: "6:00 "
